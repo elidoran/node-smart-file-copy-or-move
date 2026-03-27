@@ -42,7 +42,7 @@
   "devDependencies": {
     "build-file-tree-from-object": "^0.1.0",
     "coveralls": "^3.0.4",
-    "eslint": "^6.0.1",
+    "eslint": "^10.1.0",
     "istanbul": "^0.4.5",
     "mocha": "^6.1.4",
     "mocha-lcov-reporter": "^1.3.0",
